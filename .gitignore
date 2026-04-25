@@ -1,0 +1,13 @@
+__pycache__/
+.DS_Store
+*.pyc
+
+# Local archives and expanded data
+*.zip
+quotes.csv
+
+# Generated outputs
+Report-*.out
+quotes.index
+quotes.db*
+recent_found_indices.txt
